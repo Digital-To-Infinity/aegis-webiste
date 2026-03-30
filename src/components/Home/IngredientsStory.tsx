@@ -1,40 +1,40 @@
 import { motion } from "framer-motion";
 import { Leaf, ShieldCheck, Beaker, Sparkles, CheckCircle2 } from "lucide-react";
-import ingredientsImg from "@/assets/hero-snacks.jpg"; 
+import ingredientsImg from "@/assets/products/groundnut-oil.png";
 
 const features = [
     {
         icon: Leaf,
-        title: "Sourced from the Heart",
-        tag: "100% Organic",
-        description: "Every nut, seed, and fruit is hand picked from certified organic farms that prioritize soil health and biodiversity.",
+        title: "Sourced from the Soil",
+        tag: "100% Native Seeds",
+        description: "We source the finest native variety peanuts, sesame seeds, and coconuts directly from farmers who practice sustainable agriculture.",
         bgColor: "bg-emerald-50",
         iconColor: "text-emerald-600",
     },
     {
         icon: ShieldCheck,
-        title: "Zero Compromise",
-        tag: "Preservative Free",
-        description: "We use traditional dehydration techniques instead of chemical preservatives to keep our snacks fresh and nutrient-dense.",
+        title: "Traditional Extraction",
+        tag: "Wood Pressed",
+        description: "Extracted using the ancient wooden ghani method at slow speeds to ensure no heat is generated, preserving vital nutrients.",
         bgColor: "bg-blue-50",
         iconColor: "text-blue-600",
     },
     {
         icon: Beaker,
-        title: "Nutrient Locked",
+        title: "Purity Guaranteed",
         tag: "Lab Tested",
-        description: "Our proprietary process ensures that essential vitamins and minerals are preserved, giving you the energy you need.",
+        description: "Our oils are unfiltered and undergo rigorous lab testing to ensure they are free from chemicals, solvents, and argemone oil.",
         bgColor: "bg-purple-50",
         iconColor: "text-purple-600",
     },
-    {
-        icon: Sparkles,
-        title: "Natural Sweetness",
-        tag: "Superfood",
-        description: "Sweetened only with premium Deglet Noor dates and raw forest honey. No refined sugar or artificial sweeteners, ever.",
-        bgColor: "bg-amber-50",
-        iconColor: "text-amber-600",
-    },
+    // {
+    //     icon: Sparkles,
+    //     title: "Aroma & Flavor",
+    //     tag: "Authentic Taste",
+    //     description: "Experience the distinct nutty aroma and rich flavor that only true cold-pressed oils can deliver to your cooking.",
+    //     bgColor: "bg-amber-50",
+    //     iconColor: "text-amber-600",
+    // },
 ];
 
 const IngredientsStory = () => {
@@ -53,16 +53,15 @@ const IngredientsStory = () => {
                             className="mb-12"
                         >
                             <span className="inline-block px-4 py-1.5 rounded-full bg-accent/10 text-accent text-sm font-bold tracking-widest uppercase mb-4">
-                                The Ingredients Story
+                                The Process
                             </span>
                             <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-gray-900 leading-tight mb-6">
-                                Nature's Finest,<br />
-                                <span className="text-primary italic">Crafted for You.</span>
+                                Nature's Potency,<br />
+                                <span className="text-primary italic">Preserved in Wood.</span>
                             </h2>
                             <p className="text-gray-600 text-lg max-w-2xl leading-relaxed">
-                                We believe that the best snacks come from simple, honest ingredients.
-                                Our journey starts at the farm and ends in your hand—with nothing
-                                artificial in between.
+                                We believe that the best oils are made the way our ancestors made them.
+                                Slow, cold, and pure. No shortcuts, no heating, just the essence of the seed.
                             </p>
                         </motion.div>
 

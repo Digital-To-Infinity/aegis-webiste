@@ -5,25 +5,25 @@ const brandValues = [
     {
         icon: Leaf,
         title: "100% Natural",
-        description: "Premium ingredients, handpicked from organic sources for peak quality.",
+        description: "Premium nuts and seeds, sourced directly from farmers for peak quality.",
         color: "from-emerald-400 to-green-600"
     },
     {
         icon: ShieldCheck,
-        title: "No Preservatives",
-        description: "Pure goodness without hidden chemicals or artificial shelf-life extenders.",
+        title: "Chemical Free",
+        description: "Zero refining, bleaching, or deodorizing. Just pure, unadulterated oil.",
         color: "from-blue-400 to-indigo-600"
     },
     {
         icon: Heart,
-        title: "No Added Sugar",
-        description: "Naturally sweetened with high-quality dates, jaggery, and raw honey.",
+        title: "Heart Healthy",
+        description: "Rich in natural nutrients, antioxidants, and healthy fats for your well-being.",
         color: "from-rose-400 to-red-600"
     },
     {
         icon: Sparkles,
-        title: "Handcrafted",
-        description: "Made in small, artisanal batches to ensure perfection in every bite.",
+        title: "Wood Pressed",
+        description: "Extracted using traditional wooden ghani (Mara Chekku) to retain flavor and aroma.",
         color: "from-amber-400 to-orange-600"
     },
 ];
@@ -43,7 +43,7 @@ const BrandValues = () => {
                         viewport={{ once: true }}
                         className="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-4"
                     >
-                        Why Choose <span className="text-accent">It's Nutri?</span>
+                        Why Choose <span className="text-accent">Lakdi Ghana Oil?</span>
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0, y: 20 }}
@@ -52,7 +52,7 @@ const BrandValues = () => {
                         transition={{ delay: 0.1 }}
                         className="text-primary text-lg md:text-xl"
                     >
-                        We believe that snacking should be a guilt-free celebration of health and taste.
+                        We bring you the goodness of tradition, ensuring health and purity in every drop.
                     </motion.p>
                 </div>
 

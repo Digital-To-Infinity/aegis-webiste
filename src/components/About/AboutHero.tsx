@@ -92,9 +92,9 @@ const AboutHero = () => {
                         }}
                         className="font-serif text-5xl sm:text-6xl lg:text-8xl font-black leading-[1.05] tracking-tight text-gray-900"
                     >
-                        Born From a Love of {" "}
+                        Purity Extracted <br />
                         <span className="relative bg-gradient-to-r from-accent via-orange-500 to-emerald-600 bg-clip-text text-transparent italic">
-                            Real Food
+                            With Tradition
                             <motion.span
                                 className="absolute -bottom-2 left-0 w-full h-2 bg-accent/20 rounded-full"
                                 initial={{ width: 0 }}
@@ -112,9 +112,8 @@ const AboutHero = () => {
                         }}
                         className="text-gray-600 text-xl mt-10 leading-relaxed max-w-2xl mx-auto font-medium"
                     >
-                        At It’s Nutri, we ripped up the rulebook on snacking.
-                        No chemicals, no compromises—just pure nature, crafted
-                        into high-performance fuel for your everyday adventures.
+                        At Lakdi Ghana Oil, we are reviving the ancient art of oil extraction.
+                        No chemicals, no heat — just fresh, wholesome oil, crafted the way nature intended.
                     </motion.p>
 
                     {/* Trust Indicators */}

@@ -1,10 +1,10 @@
-import chocolateBerries from "@/assets/products/chocolate-berries.jpg";
-import hazelnutBlast from "@/assets/products/hazelnut-blast.jpg";
-import foxtailNuts from "@/assets/products/foxtail-nuts.jpg";
-import chatpataMakhana from "@/assets/products/chatpata-makhana.jpg";
-import methiLadoos from "@/assets/products/methi-ladoos.jpg";
-import oatsStrawberry from "@/assets/products/oats-strawberry.jpg";
-import bakedPoha from "@/assets/products/baked-poha.jpg";
+import almondOil from "@/assets/products/almond-oil.png";
+import coconutOil from "@/assets/products/coconut-oil.png";
+import flaxseedOil from "@/assets/products/flaxseed-oil.png";
+import groundnutOil from "@/assets/products/groundnut-oil.png";
+import mustardOil from "@/assets/products/mustard-oil.png";
+import sesameOil from "@/assets/products/sesame-oil.png";
+import sunflowerOil from "@/assets/products/sunflower-oil.png";
 
 export interface Product {
   id: string;
@@ -20,80 +20,80 @@ export interface Product {
 
 export const products: Product[] = [
   {
-    id: "chocolate-berries",
-    name: "Chocolate Berries",
-    ingredients: "Dates, Cocoa, Ragi, Berries & Nuts",
+    id: "almond-oil",
+    name: "Almond Oil",
+    ingredients: "100% Pure Almonds",
+    price: 599,
+    image: almondOil,
+    bestseller: true,
+    category: "Cold Pressed Oils",
+    description: "Premium cold-pressed almond oil, perfect for cooking and skincare. Rich in Vitamin E and antioxidants.",
+    weight: "500ml",
+  },
+  {
+    id: "coconut-oil",
+    name: "Coconut Oil",
+    ingredients: "100% Pure Coconut",
     price: 349,
-    image: chocolateBerries,
+    image: coconutOil,
     bestseller: true,
-    category: "Energy Bites",
-    description: "A rich, chocolatey treat packed with the goodness of dates, cocoa, ragi, and mixed berries. No added sugar, just pure indulgence.",
-    weight: "200g",
+    category: "Cold Pressed Oils",
+    description: "Pure and filtered coconut oil made from high-quality coconuts. Ideal for cooking, hair, and skin.",
+    weight: "500ml",
   },
   {
-    id: "hazelnut-nutella-blast",
-    name: "Hazelnut Nutella Blast",
-    ingredients: "Pure Hazelnut, Almonds, Dates, Jaggery",
-    price: 399,
-    image: hazelnutBlast,
-    bestseller: true,
-    category: "Energy Bites",
-    description: "Creamy hazelnut bliss made with pure hazelnuts, almonds, and dates sweetened with jaggery. A guilt-free Nutella experience.",
-    weight: "200g",
+    id: "flaxseed-oil",
+    name: "Flaxseed Oil",
+    ingredients: "100% Flaxseeds",
+    price: 449,
+    image: flaxseedOil,
+    bestseller: false,
+    category: "Cold Pressed Oils",
+    description: "Nutrient-rich flaxseed oil, high in Omega-3 fatty acids. Great for salads and smoothies.",
+    weight: "250ml",
   },
   {
-    id: "foxtail-nuts-seeds",
-    name: "Foxtail Nuts & Seeds",
-    ingredients: "Foxtail Millet, Dates, Nuts & Seeds",
+    id: "groundnut-oil",
+    name: "Groundnut Oil",
+    ingredients: "100% Groundnuts",
     price: 299,
-    image: foxtailNuts,
-    bestseller: false,
-    category: "Bars",
-    description: "Crunchy millet bars loaded with nuts and seeds, naturally sweetened with dates. Perfect for on-the-go nutrition.",
-    weight: "180g",
-  },
-  {
-    id: "chatpata-makhana",
-    name: "Chatpata Makhana",
-    ingredients: "Roasted Makhana, Spices, Rock Salt",
-    price: 249,
-    image: chatpataMakhana,
-    bestseller: false,
-    category: "Savory Snacks",
-    description: "Crispy roasted fox nuts with a tangy, spicy twist. Light, crunchy, and absolutely addictive.",
-    weight: "100g",
-  },
-  {
-    id: "methi-ladoos",
-    name: "Methi Ladoos",
-    ingredients: "Fenugreek, Pure Ghee, Jaggery, Dry Fruits",
-    price: 379,
-    image: methiLadoos,
-    bestseller: false,
-    category: "Traditional",
-    description: "Handcrafted traditional methi ladoos made with pure ghee and jaggery. A wholesome winter delicacy.",
-    weight: "250g",
-  },
-  {
-    id: "oats-strawberry",
-    name: "Oats Strawberry",
-    ingredients: "Rolled Oats, Dried Strawberry, Honey, Seeds",
-    price: 279,
-    image: oatsStrawberry,
+    image: groundnutOil,
     bestseller: true,
-    category: "Bars",
-    description: "Wholesome oat bars studded with real dried strawberries and crunchy seeds. A delicious breakfast or snack option.",
-    weight: "180g",
+    category: "Cooking Oils",
+    description: "Traditional cold-pressed groundnut oil. Adds a distinct nutty aroma and flavor to your dishes.",
+    weight: "1L",
   },
   {
-    id: "baked-poha-chiwda",
-    name: "Baked Poha Chiwda",
-    ingredients: "Flattened Rice, Peanuts, Curry Leaves, Spices",
-    price: 199,
-    image: bakedPoha,
+    id: "mustard-oil",
+    name: "Mustard Oil",
+    ingredients: "100% Mustard Seeds",
+    price: 249,
+    image: mustardOil,
     bestseller: false,
-    category: "Savory Snacks",
-    description: "Light and crispy baked chiwda made from flattened rice with peanuts and aromatic curry leaves. Zero oil, full flavor.",
-    weight: "150g",
+    category: "Cooking Oils",
+    description: "Strong and pungent mustard oil, essential for Indian cooking. Cold-pressed to retain natural benefits.",
+    weight: "1L",
+  },
+  {
+    id: "sesame-oil",
+    name: "Sesame Oil",
+    ingredients: "100% Sesame Seeds",
+    price: 399,
+    image: sesameOil,
+    bestseller: false,
+    category: "Cooking Oils",
+    description: "Aromatic sesame oil, widely used in Asian cuisine and Ayurvedic practices. Rich in antioxidants.",
+    weight: "500ml",
+  },
+  {
+    id: "sunflower-oil",
+    name: "Sunflower Oil",
+    ingredients: "100% Sunflower Seeds",
+    price: 229,
+    image: sunflowerOil,
+    bestseller: false,
+    category: "Cooking Oils",
+    description: "Light and healthy sunflower oil. High smoke point makes it perfect for frying and everyday cooking.",
+    weight: "1L",
   },
 ];

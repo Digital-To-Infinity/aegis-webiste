@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Heart, Sparkles, Quote } from "lucide-react";
-import aboutImg from "@/assets/hero-snacks.jpg";
+import aboutImg from "@/assets/products/sesame-oil.png";
 
 const OurStory = () => {
     return (
@@ -51,7 +51,7 @@ const OurStory = () => {
                         >
                             <Quote className="w-5 h-5 text-accent mb-2" />
                             <p className="text-sm font-medium leading-relaxed italic">
-                                "We don't just make snacks; we nourish lifestyles."
+                                "We don't just make oil; we bring back health to your kitchen."
                             </p>
                         </motion.div>
                     </motion.div>
@@ -69,19 +69,19 @@ const OurStory = () => {
 
                         <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-8">
                             Born From a Love <br />
-                            <span className="text-accent italic">Of Real Food.</span>
+                            <span className="text-accent italic">Of Purity.</span>
                         </h1>
 
                         <div className="space-y-6 text-gray-600 text-lg leading-relaxed">
                             <p>
-                                <strong className="text-gray-900 font-bold">It's Nutri</strong> didn't start in a corporate boardroom. It started in a home kitchen with a simple frustration: why are "healthy" snacks either boring or full of hidden chemicals?
+                                <strong className="text-gray-900 font-bold">Lakdi Ghana Oil</strong> started with a simple realization: modern refined oils are stripped of all their natural goodness. We wanted to bring back the authentic taste and health benefits of traditional oils.
                             </p>
                             <p>
-                                We spent months sourcing the perfect <span className="text-primary font-semibold">Deglet Noor dates</span>, raw forest honey, and organic nuts to prove that you don't need refined sugar to satisfy a craving.
+                                We traveled across the country to find the best farmers and authentic wooden ghanis to ensure that every drop of oil we produce is as pure as nature intended.
                             </p>
                         </div>
                         <div className="mt-10 pt-10 border-t border-gray-200">
-                            <p className="text-gray-600 text-lg leading-relaxed">We spent months obsessing over raw ingredients sourcing the finest dates, cold pressed nuts, and organic seeds. Our philosophy is simple: if nature didn't make it, we don't use it. No hidden sugars, no chemical fillers, just pure energy.</p>
+                            <p className="text-gray-600 text-lg leading-relaxed">We adhere strictly to the cold-press method, ensuring the oil temperature never exceeds a certain limit, preserving the vital nutrients, antioxidants, and the distinct aroma of the seeds.</p>
                         </div>
                     </motion.div>
 

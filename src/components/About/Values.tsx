@@ -4,30 +4,30 @@ import { Leaf, Heart, ShieldCheck, Award } from "lucide-react";
 const values = [
     {
         icon: Leaf,
-        title: "Sourced from Nature",
-        desc: "We handpick every ingredient from trusted farmers who share our commitment to organic quality and environmental sustainability.",
-        highlight: "100% Organic Origins",
+        title: "Pure Origins",
+        desc: "We source only the highest quality native seeds, ensuring that the oil you get is rich in natural flavor and nutrients.",
+        highlight: "100% Native Seeds",
         color: "group-hover:text-emerald-500"
     },
     {
         icon: ShieldCheck,
-        title: "Zero Preservatives",
-        desc: "Our products have a short, readable ingredients list — nothing artificial, chemical, or synthetic ever makes it into our kitchen.",
-        highlight: "Clean Label Certified",
+        title: "Zero Chemicals",
+        desc: "Our oils are completely free from refining agents, bleaching, deodorizers, or mineral oils. Just pure, natural oil.",
+        highlight: "Unrefined & Pure",
         color: "group-hover:text-blue-500"
     },
     {
         icon: Heart,
-        title: "Made with Love",
-        desc: "Small-batch production ensures every snack meets our exacting standards. We prioritize nutritional integrity over mass production.",
-        highlight: "Artisanal Batches",
+        title: "Wood Pressed",
+        desc: "We use traditional wooden ghani (Mara Chekku) extraction to ensure low heat, preserving the oil's vital nutrients.",
+        highlight: "Traditional Method",
         color: "group-hover:text-rose-500"
     },
     {
         icon: Award,
-        title: "Quality First",
-        desc: "Every single batch undergoes three layers of rigorous quality checks and lab testing before it is allowed to reach your hands.",
-        highlight: "Lab-Tested Purity",
+        title: "Lab Tested",
+        desc: "Every batch is tested for purity and quality parameters to ensure you get nothing but the best for your family.",
+        highlight: "Certified Quality",
         color: "group-hover:text-amber-500"
     },
 ];
@@ -42,7 +42,7 @@ const Values = () => {
                         The Standards We <span className="text-accent italic">Live By</span>
                     </h2>
                     <p className="text-gray-600 text-lg">
-                        Transparency isn't just a buzzword for us; it’s the core of how we craft every single bite.
+                        Purity isn't just a promise; it’s the core of how we extract every single drop.
                     </p>
                 </div>
 

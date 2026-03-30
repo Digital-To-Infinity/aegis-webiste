@@ -15,13 +15,13 @@ const contactDetails = [
     {
         icon: MapPin,
         title: "Visit Us",
-        text: "Mumbai, Maharashtra, India",
+        text: "Panvel, Navi Mumbai, Maharashtra, India",
         description: "Our main distribution center and office."
     },
     {
         icon: Mail,
         title: "Email Us",
-        text: "hello@itsnutri.com",
+        text: "hello@lakdighanaoil.com",
         description: "For support and general inquiries."
     },
     {

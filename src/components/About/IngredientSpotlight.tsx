@@ -4,33 +4,33 @@ import { Zap, Brain, Sparkles, Beaker, ShieldCheck, ChevronRight } from 'lucide-
 
 const ingredients = [
     {
-        id: "dates",
-        name: "Medjool Dates",
-        title: "Sustained Energy",
-        description: "The natural powerhouse for sustained energy without the crash.",
-        science: "Dates are rich in natural sugars (fructose and glucose) and fiber, ensuring a slow release of energy. They contain potassium and magnesium which aid in muscle function and recovery.",
+        id: "groundnut",
+        name: "Peanuts",
+        title: "Heart Health",
+        description: "Naturally sweet and aromatic peanuts for the perfect cooking oil.",
+        science: "Rich in resveratrol, monounsaturated fats, and Vitamin E. Our cold-pressed groundnut oil helps maintain healthy cholesterol levels and heart function.",
         icon: <Zap className="w-8 h-8 text-burnt-orange" />,
         color: "bg-[#FFF4E0]",
         accent: "text-burnt-orange",
-        badge: "Natural Fuel"
+        badge: "Cooking Essential"
     },
     {
-        id: "nuts",
-        name: "Cold-Pressed Nuts",
-        title: "Brain & Heart Health",
-        description: "For healthy brain fats and protein that keep you sharp and full.",
-        science: "Rich in Omega-3 fatty acids and Vitamin E, our cold-pressing process preserves the healthy monounsaturated fats that support cognitive function and cardiovascular health.",
+        id: "sesame",
+        name: "Sesame Seeds",
+        title: "Ancient Wisdom",
+        description: "The 'Queen of Oilseeds', revered in Ayurveda for its healing properties.",
+        science: "Packed with sesamol and sesamin, powerful antioxidants. Sesame oil supports bone health, lowers blood pressure, and is excellent for skin and hair.",
         icon: <Brain className="w-8 h-8 text-forest" />,
         color: "bg-[#E6EDEA]",
         accent: "text-forest",
-        badge: "Cognitive Boost"
+        badge: "Ayurvedic Gold"
     },
     {
-        id: "honey",
-        name: "Raw Honey",
-        title: "Antioxidant Rich",
-        description: "Nature's antioxidant-rich sweetener that supports your immune system.",
-        science: "Unlike processed sugar, raw honey contains polyphenols and flavonoids that act as natural antioxidants. It has antibacterial properties and a lower glycemic index.",
+        id: "coconut",
+        name: "Dried Coconut",
+        title: "Superfood",
+        description: "Pure sulphur-free copra for sweet, aromatic oil.",
+        science: "Contains Medium Chain Triglycerides (MCTs) like lauric acid, which boost metabolism, support immunity, and provide instant energy without storing fat.",
         icon: <Sparkles className="w-8 h-8 text-burnt-orange" />,
         color: "bg-[#FFF9E6]",
         accent: "text-burnt-orange",
@@ -63,8 +63,8 @@ const IngredientSpotlight = () => {
                             Ingredient <span className="text-accent italic">Spotlight</span>
                         </h2>
                         <p className="text-lg md:text-xl text-forest/70 leading-relaxed font-sans">
-                            We don't just use natural ingredients; we select them for their biological benefits.
-                            Explore the science that fuels every Nutri bite.
+                            We don't just use seeds; we select the best native varieties for maximum nutrition.
+                            Explore the benefits of our wood-pressed oils.
                         </p>
                     </motion.div>
                 </div>

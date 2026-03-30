@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Heart, ShoppingBag, User, Menu, X, Leaf } from "lucide-react";
+import { Heart, ShoppingBag, User, Menu, X, Droplet } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
@@ -38,9 +38,10 @@ const Navbar = () => {
       <div className="flex items-center justify-between h-16 sm:h-20 px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 group">
-          <Leaf className="h-7 w-7 text-accent transition-transform group-hover:rotate-12" />
-          <span className="text-xl sm:text-2xl font-serif font-bold text-foreground">
-            It's <span className="text-accent">Nutri</span>
+          <Droplet className="h-7 w-7 text-accent transition-transform group-hover:rotate-12" />
+          <span className={`text-xl sm:text-2xl font-serif font-bold ${location.pathname === "/" && !scrolled ? "text-white" : "text-foreground"
+            }`}>
+            Lakdi <span className="text-accent">Ghana</span> Oil
           </span>
         </Link>
 
@@ -50,7 +51,9 @@ const Navbar = () => {
             <Link
               key={link.path}
               to={link.path}
-              className={`text-lg font-semibold tracking-wide transition-colors hover:text-accent ${location.pathname === link.path ? "text-accent" : "text-foreground"
+              className={`text-lg font-semibold tracking-wide transition-colors hover:text-accent ${location.pathname === link.path
+                ? "text-accent"
+                : location.pathname === "/" && !scrolled ? "text-white" : "text-foreground"
                 }`}
             >
               {link.name}
@@ -65,7 +68,8 @@ const Navbar = () => {
             className="relative p-2.5 rounded-full hover:bg-secondary transition-colors"
             aria-label="Wishlist"
           >
-            <Heart className="h-6 w-6 text-foreground" />
+            <Heart className={`h-6 w-6 ${location.pathname === "/" && !scrolled ? "text-white" : "text-foreground"
+              }`} />
             {wishCount > 0 && (
               <span className="absolute -top-0.5 -right-0.5 h-4.5 w-4.5 flex items-center justify-center text-[10px] font-bold rounded-full bg-accent text-accent-foreground min-w-[18px] h-[18px]">
                 {wishCount}
@@ -77,7 +81,8 @@ const Navbar = () => {
             className="relative p-2.5 rounded-full hover:bg-secondary transition-colors"
             aria-label="Cart"
           >
-            <ShoppingBag className="h-6 w-6 text-foreground" />
+            <ShoppingBag className={`h-6 w-6 ${location.pathname === "/" && !scrolled ? "text-white" : "text-foreground"
+              }`} />
             {cartCount > 0 && (
               <span className="absolute -top-0.5 -right-0.5 flex items-center justify-center text-[10px] font-bold rounded-full bg-accent text-accent-foreground min-w-[18px] h-[18px]">
                 {cartCount}
@@ -96,7 +101,13 @@ const Navbar = () => {
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Menu"
           >
-            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            {mobileOpen ? (
+              <X className={`h-5 w-5 ${location.pathname === "/" && !scrolled ? "text-white" : "text-foreground"
+                }`} />
+            ) : (
+              <Menu className={`h-5 w-5 ${location.pathname === "/" && !scrolled ? "text-white" : "text-foreground"
+                }`} />
+            )}
           </button>
         </div>
       </div>

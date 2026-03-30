@@ -3,24 +3,24 @@ import { CheckCircle2, XCircle } from "lucide-react";
 
 const comparisonData = [
     {
-        feature: "The Sweetener",
-        nutri: "Raw Dates & Forest Honey",
-        market: "Refined Sugar & High Fructose Syrup",
+        feature: "Extraction Method",
+        nutri: "Wood Pressed (Low Heat)",
+        market: "Solvent Extraction (High Heat)",
     },
     {
-        feature: "Quality of Fats",
-        nutri: "Zero Oil / Cold Pressed",
-        market: "Palm Oil & Hydrogenated Fats",
+        feature: "Nutrient Retention",
+        nutri: "100% Retained",
+        market: "Lost due to heat & chemicals",
     },
     {
-        feature: "Flavor & Color",
-        nutri: "100% Fruits & Spices",
-        market: "Artificial Flavors & Colors",
+        feature: "Aroma & Flavor",
+        nutri: "Authentic & Strong",
+        market: "Odorless & Bland",
     },
     {
-        feature: "Shelf Life",
-        nutri: "Natural Dehydration",
-        market: "Chemical Preservatives",
+        feature: "Chemicals Used",
+        nutri: "Zero Chemicals",
+        market: "Hexane, Bleach, Deodorizers",
     },
 ];
 
@@ -38,8 +38,8 @@ const Comparison = () => {
                         Why We Are <span className="italic text-accent">Different</span>
                     </motion.h2>
                     <p className="text-muted-foreground text-lg">
-                        We believe in honest ingredients. Here is a simple look at how we compare
-                        to conventional snacks you find on the shelf.
+                        See the difference between our traditional wood-pressed oils and the
+                        highly processed refined oils found in the market.
                     </p>
                 </div>
 

@@ -18,7 +18,7 @@ const Index = () => {
       <BrandValues />
       <Bestsellers onQuickView={setQuickView} />
       <IngredientsStory />
-      <Comparison />
+      {/* <Comparison /> */}
       <CTA />
       <QuickViewModal product={quickView} onClose={() => setQuickView(null)} />
     </div>

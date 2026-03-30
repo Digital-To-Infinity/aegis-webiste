@@ -61,8 +61,8 @@ const ProductHero = () => {
                         transition={{ duration: 0.8, delay: 0.2 }}
                         className="text-lg text-muted-foreground mb-10 leading-relaxed"
                     >
-                        Wholesome, preservative-free snacks crafted from the finest ingredients.
-                        No hidden sugars, just pure nutrition for your everyday energy.
+                        Authentic, wood-pressed oils crafted from the finest native seeds.
+                        No chemicals or refining, just pure nutrition for your daily cooking.
                     </motion.p>
                 </div>
             </div>

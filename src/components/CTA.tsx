@@ -13,9 +13,9 @@ interface CTAProps {
 }
 
 const CTA = ({
-    title = "Ready to Snack Better?",
-    description = "Join thousands who've made the switch to natural, guilt-free snacking.",
-    buttonText = "Explore Collection",
+    title = "Experience True Purity",
+    description = "Join thousands who have switched to authentic wood-pressed oils for better health.",
+    buttonText = "Shop Oils",
     buttonLink = "/products",
     className = "",
 }: CTAProps) => {
@@ -69,13 +69,13 @@ const CTA = ({
                                     className="flex items-center gap-2 text-accent text-xs font-bold tracking-[0.3em] uppercase mb-6"
                                 >
                                     <Sparkles className="w-4 h-4" />
-                                    Elevate Your Snacking
+                                    Purity in Every Drop
                                 </motion.div>
 
                                 <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
                                     {title.split(" ").map((word, i) => (
                                         <span key={i} className="inline-block mr-3">
-                                            {word === "Better?" || word === "Nutri" ? (
+                                            {word.includes("Purity") || word.includes("Experience") ? (
                                                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-emerald-400">
                                                     {word}
                                                 </span>
@@ -118,7 +118,7 @@ const CTA = ({
                                     to="/about"
                                     className="group flex items-center lg:justify-end gap-2 text-gray-400 hover:text-white transition-colors text-sm font-medium mt-2"
                                 >
-                                    <span>Our health philosophy</span>
+                                    <span>Our Heritage</span>
                                     <div className="w-6 h-px bg-gray-600 group-hover:w-10 group-hover:bg-accent transition-all duration-300" />
                                 </Link>
                             </div>

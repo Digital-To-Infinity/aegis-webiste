@@ -41,11 +41,10 @@ const Footer = () => {
           <motion.div variants={itemVariants} className="space-y-6">
             <Link to="/" className="flex items-center gap-2 group w-fit">
               <Leaf className="h-7 w-7 text-accent group-hover:rotate-12 transition-transform" />
-              <span className="text-2xl font-serif font-bold tracking-tight">It's Nutri</span>
+              <span className="text-2xl font-serif font-bold tracking-tight">Lakdi Ghana Oil</span>
             </Link>
             <p className="text-primary-foreground/70 leading-relaxed">
-              Crafting wholesome, preservative-free snacks from nature's finest ingredients.
-              We believe healthy eating should be effortless and delicious.
+              Bringing you the purest cold-pressed oils, extracted using traditional wooden ghani methods to preserve natural nutrients and authentic flavor.
             </p>
             <div className="flex gap-4">
               {[
@@ -100,10 +99,10 @@ const Footer = () => {
             </h4>
             <ul className="space-y-4">
               {[
-                ["Energy Bites", "/products"],
-                ["Bars", "/products"],
-                ["Savory Snacks", "/products"],
-                ["Traditional", "/products"],
+                ["Cooking Oils", "/products"],
+                ["Cold Pressed Oils", "/products"],
+                ["Hair & Skin", "/products"],
+                ["Combos", "/products"],
               ].map(([name, path]) => (
                 <li key={path}>
                   <Link
@@ -127,7 +126,7 @@ const Footer = () => {
             <div className="space-y-4 text-primary-foreground/70">
               <div className="flex gap-3">
                 <MapPin className="h-5 w-5 text-accent shrink-0" />
-                <p>123 Healthy Street, Bandra West, Mumbai, MH 400050</p>
+                <p>Panvel, Navi Mumbai, Maharashtra, India</p>
               </div>
               <div className="flex gap-3">
                 <Phone className="h-5 w-5 text-accent shrink-0" />
@@ -135,7 +134,7 @@ const Footer = () => {
               </div>
               <div className="flex gap-3">
                 <Mail className="h-5 w-5 text-accent shrink-0" />
-                <p>hello@itsnutri.com</p>
+                <p>hello@lakdighanaoil.com</p>
               </div>
             </div>
           </motion.div>
@@ -144,7 +143,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-primary-foreground/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/50">
           <div className="w-full flex justify-between items-center gap-4 md:gap-8">
-            <p>© {new Date().getFullYear()} It's Nutri. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Lakdi Ghana Oil. All rights reserved.</p>
             <div className="flex gap-6">
               <Link to="/privacy" className="hover:text-accent transition-colors">Privacy Policy</Link>
               <Link to="/terms" className="hover:text-accent transition-colors">Terms of Service</Link>

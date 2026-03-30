@@ -10,7 +10,7 @@ interface ProductGridProps {
     onClearFilters?: () => void;
 }
 
-const categories = ["All", ...Array.from(new Set(products.map((p) => p.category)))];
+// const categories = ["All", ...Array.from(new Set(products.map((p) => p.category)))];
 
 const ProductGrid = ({ onQuickView, searchQuery = "", onClearFilters }: ProductGridProps) => {
     const [activeCategory, setActiveCategory] = useState("All");
@@ -24,7 +24,7 @@ const ProductGrid = ({ onQuickView, searchQuery = "", onClearFilters }: ProductG
 
     return (
         <>
-            <div className="flex flex-wrap justify-center gap-3 mb-12">
+            {/* <div className="flex flex-wrap justify-center gap-3 mb-12">
                 {categories.map((cat) => {
                     const isActive = activeCategory === cat;
 
@@ -48,7 +48,7 @@ const ProductGrid = ({ onQuickView, searchQuery = "", onClearFilters }: ProductG
                         </button>
                     );
                 })}
-            </div>
+            </div> */}
 
             <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 min-h-[400px]">
                 {filtered.length > 0 ? (

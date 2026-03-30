@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Leaf, Mail, Lock, User } from "lucide-react";
+import { Droplet, Mail, Lock, User } from "lucide-react";
 import { toast } from "sonner";
 import { Link } from "react-router-dom";
 
@@ -23,12 +23,12 @@ const Auth = () => {
       >
         <div className="text-center mb-8">
           <Link to="/" className="inline-flex items-center gap-2 mb-6">
-            <Leaf className="h-7 w-7 text-accent" />
-            <span className="text-2xl font-serif font-bold">It's <span className="text-accent">Nutri</span></span>
+            <Droplet className="h-7 w-7 text-accent" />
+            <span className="text-2xl font-serif font-bold">Lakdi <span className="text-accent">Ghana Oil</span></span>
           </Link>
           <h1 className="font-serif text-2xl font-bold">{isLogin ? "Welcome Back" : "Create Account"}</h1>
           <p className="text-sm text-muted-foreground mt-1">
-            {isLogin ? "Sign in to your account" : "Join the healthy snacking community"}
+            {isLogin ? "Sign in to your account" : "Join the tradition of purity"}
           </p>
         </div>
 
@@ -38,9 +38,8 @@ const Auth = () => {
               <button
                 key={tab}
                 onClick={() => setIsLogin(i === 0)}
-                className={`flex-1 py-2.5 rounded-lg text-sm font-medium transition-colors ${
-                  (i === 0) === isLogin ? "bg-background text-foreground shadow-sm" : "text-muted-foreground"
-                }`}
+                className={`flex-1 py-2.5 rounded-lg text-sm font-medium transition-colors ${(i === 0) === isLogin ? "bg-background text-foreground shadow-sm" : "text-muted-foreground"
+                  }`}
               >
                 {tab}
               </button>
